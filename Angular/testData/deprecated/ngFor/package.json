@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@angular/common": "0.0.0",
+    "@angular/common": "20.3.25",
     "@angular/core": "0.0.0"
   }
 }
